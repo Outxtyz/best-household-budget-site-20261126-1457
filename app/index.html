@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth — Household Budget</title>
+<meta name="description" content="Hearth keeps one household's money in one place: a monthly budget planner, an expense tracker, savings goals and a 50/30/20 calculator.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-name">Hearth</span>
+      <span class="brand-sub">Household Budget</span>
+    </a>
+    <nav class="mainnav" aria-label="Main navigation">
+      <a href="#/" data-route="dashboard">Dashboard</a>
+      <a href="#/expenses" data-route="expenses">Expenses</a>
+      <a href="#/budget" data-route="budget">Budget</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/calculator" data-route="calculator">50/30/20</a>
+    </nav>
+    <div class="household">
+      <span class="household-label">Household</span>
+      <strong id="household-name">The Rivera Household</strong>
+      <span class="month-pill" id="month-pill">November 2026</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<noscript><p class="wrap noscript-note">Hearth needs JavaScript to track your budget — please enable it and reload.</p></noscript>
+
+<footer class="wrap footer">
+  <p>Hearth stores your budget on this device only — nothing leaves your browser.
+  Figures shown are the Rivera household's example data for November 2026; edit anything and it stays yours.</p>
+  <p><button class="linklike" id="reset-demo" type="button">Reset example data</button>
+  <span class="footer-sep">·</span> Built for the make.fun household budget bounty.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>

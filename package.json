@@ -1,0 +1,1 @@
+{"description":"Hearth — a household budget site for the make.fun bounty.","name":"hearth-budget-site","private":true,"scripts":{"hand-in":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
